@@ -377,6 +377,6 @@ ECommerceApp/
 
 ---
 
-> **Hazırlayan:** E-Ticaret Test Projesi  
+> **Hazırlayan:** İsmail Kerem Bayrakçı 
 > **Tarih:** Haziran 2026  
 > **Amaç:** Yazılım test kavramlarının pratik uygulaması ve STLC sürecinin gösterimi
